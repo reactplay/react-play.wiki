@@ -16,6 +16,7 @@ A few things,
 
 ## Solution Proposals
 
+- [Sharing Plays on Social Media with Meta Information](https://github.com/atapas/react-play/wiki/Sharing-Play-on-Social-Media-with-Meta-Information)
 - [Storing the Play Meta Data into Data Store](https://github.com/atapas/react-play/wiki/Storing-the-Play-Meta-Data-into-Data-Store)
 - [Ability for the Users to Like a Play](https://github.com/atapas/react-play/wiki/Ability-for-the-Users-to-Like-a-Play)
 - [Integrating Authentication System](https://github.com/atapas/react-play/wiki/Integrating-Authentication-System)
