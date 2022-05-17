@@ -49,11 +49,11 @@ This section provides you with pointers to make your code look and work better i
 - ✔ Always clear off timers like setTimeout, setInterval in the useEffect.
 
 ## Pull Request Etiquettes
-- ✔ When you create a PR, you need to provide all the answers in the descriptions. Please do not leave them empty. You need to minimally provide a description, and issue a link. A Code reviewer may not start reviewing without these details provided.
-- ✔ When Ready for review, please add the `review ready` label. If you do not have permission to add it, please ignore it.
+- ✔ When you create a PR, you need to provide all the answers in the description. Please do not leave them empty. You need to minimally provide a description and a link to the related issue on GitHub. A Code reviewer may not start reviewing without these details provided.
+- ✔ When Ready for review, please add the `review ready` label. If you do not have permission to add it, please provide a comment saying Review Ready.
 - ✔ Always Resolve all the comments.
 - ✔ Keep the PR comments interactive. Ask questions, and clarify doubts, Code Reviewers are listening!
-- ✔ Please check and respond to your PR at least once in 2 days to get it merged faster.
+- ✔ Please check and respond to your PR comments at least once in 2 days to get it merged faster.
 - ✔ Have Patience!
 
 
