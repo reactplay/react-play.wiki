@@ -15,7 +15,38 @@ The objective of this page is to document Code Review Checklist to follow by the
 - ✔ Finally check if your code changes work as expected without impacting other functionalities.
 
 ## Coding Standards
-TBA
+This section provides you with pointers to make your code look and work better in practice.
+
+### General
+- ✔ Take care of the casing of variables, function names, modules, and style names.
+- ✔ Refactor duplicate code by creating functions.
+- ✔ Create smaller functions.
+- ✔ Remove commented out code.
+- ✔ Remove unused code.
+- ✔ Remove console logs.
+- ✔ Provide precise comments with "why have you done certain things". The "what" and "how" part is already covered by your code.
+
+### JavaScript
+- ✔ Use modern JavaScript features as much as possible. Like Spread, Rest operators, Array/Object destructuring, Nullish coalescing operator, Optional Chaining, and many more.
+- ❌ Do not use var.
+- ✔ Use let and const. Prefer const over let wherever possible.
+- ✔ Use Arrow functions.
+
+### React
+- ✔ Create lean components. Do not overload the component with too much logic inside the render method.
+- ✔ Return early from your component as much as possible. Do not encourage too much of if-else in the JSX part.
+- ✔ Check out for duplication. Refactor your components into Hooks and re-usable utils.
+- ✔ Identify side-effects and handle them in standard hooks like `useEffect`.
+- ✔ Do not over-engineer performance with React.memo, useMemo(), or useCallback(). Ask yourself 5 times before using them, "Do I really need them?".
+- ✔ Destructure props.
+- ✔ Use functional components as much as possible.
+- ✔ Handle data loading with a loading text/indicator.
+- ✔ Handle error with an error message.
+- ✔ Embrace custom hooks. Build a mindset to write them.
+- ✔ Create and use context wisely.
+- ✔ Create and use the Global data store wisely. Do not mutate state in reducer.
+- ✔ Too many states to handle in a component? You may want to handle them as one state with an object as the value.
+- ✔ Always clear off timers like setTimeout, setInterval in the useEffect.
 
 ## Pull Request Etiquettes
 - ✔ When you create a PR, you need to provide all the answers in the descriptions. Please do not leave them empty. You need to minimally provide a description, and issue a link. A Code reviewer may not start reviewing without these details provided.
