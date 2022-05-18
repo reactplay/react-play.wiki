@@ -1,6 +1,6 @@
 ```bash
 Stage: DRAFT
-Contributor(s): atapas
+Contributor(s): atapas,koustov
 ETA: 19th May 2022
 ```
 
@@ -12,6 +12,7 @@ The objective of this page is to document Code Review Checklist to follow by the
 - ❌ Do not commit sensitive information. Always keep them in `.env` file. In this case, please inform the maintainers to include the environment variables in Vercel's settings so that the production build works well.
 - ❌ Do not commit unnecessary files like VS code settings, yarn lock, etc. Make sure you have an entry to ignore them in the `.gitignore` file.
 - ❌ There shouldn't be any new Error or Warning in the console due to your changes.
+- ❌ There shouldn't be any typo or spelling mistake.
 - ✔ Finally check if your code changes work as expected without impacting other functionalities.
 
 ## Coding Standards
