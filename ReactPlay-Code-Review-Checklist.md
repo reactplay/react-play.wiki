@@ -50,7 +50,9 @@ This section provides you with pointers to make your code look and work better i
 - ✔ Always clear off timers like setTimeout, setInterval in the useEffect.
 
 ### Styling
+- ✔ Apply CSS specificity rules
 - ❌ No Inline Styles.
+- ❌ Do not duplicate styles.
 
 ## Pull Request Etiquettes
 - ✔ When you create a PR, you need to provide all the answers in the description. Please do not leave them empty. You need to minimally provide a description and a link to the related issue on GitHub. A Code reviewer may not start reviewing without these details provided.
