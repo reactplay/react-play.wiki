@@ -48,6 +48,9 @@ This section provides you with pointers to make your code look and work better i
 - ✔ Too many states to handle in a component? You may want to handle them as one state with an object as the value.
 - ✔ Always clear off timers like setTimeout, setInterval in the useEffect.
 
+### Styling
+- ❌ No Inline Styles.
+
 ## Pull Request Etiquettes
 - ✔ When you create a PR, you need to provide all the answers in the description. Please do not leave them empty. You need to minimally provide a description and a link to the related issue on GitHub. A Code reviewer may not start reviewing without these details provided.
 - ✔ When Ready for review, please add the `review ready` label. If you do not have permission to add it, please provide a comment saying Review Ready.
