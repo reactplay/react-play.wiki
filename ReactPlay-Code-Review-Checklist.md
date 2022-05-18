@@ -1,7 +1,6 @@
 ```bash
-Stage: DRAFT
+Stage: COMPLETE
 Contributor(s): atapas,koustov
-ETA: 19th May 2022
 ```
 
 The objective of this page is to document Code Review Checklist to follow by the Developers. The Code Reviewers must follow the same checklist. The Reviewers may have additional criteria, and they are free to provide comments based on them. If the checklist needs an update, please raise a request to do that ASAP.
