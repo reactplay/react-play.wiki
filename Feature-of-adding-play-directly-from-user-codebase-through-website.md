@@ -1,4 +1,4 @@
-### Currently user follows below steps to create a play:
+### Currently user follows the below steps to create a play:
 1. clone the repo
 2. yarn install
 3. yarn create-play
