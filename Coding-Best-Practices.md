@@ -9,6 +9,7 @@
 ## General
 1. Avoid unnecessary comments
 1. Write DRY
+1. No sensitive information disclosure
 
 ## New line practices
 1. A new line after every CSS block
@@ -33,3 +34,4 @@
 1. Use `propTypes` as much as possible
 1. Avoid many props
 1. Use map rendering for an array
+1. Use ternary operator and `&&`
