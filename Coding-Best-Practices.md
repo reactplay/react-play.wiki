@@ -4,7 +4,7 @@
 1. Every check-in must be validated against responsiveness
 1. No console error 
 
-#Coding
+# Coding
 
 ## General
 1. Avoid unnecessary comments
