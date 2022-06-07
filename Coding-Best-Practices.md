@@ -7,11 +7,18 @@
 # Coding
 
 ## General
-1. Avoid unnecessary comments
+1. Avoid unnecessary comments however add proper comments
 1. Write DRY
 1. No sensitive information disclosure
 
+
 ## Naming Convention
+1. CSS class name: `kebab-case`
+1. Javascript variable name: `pascal-case`
+1. Constant: `upper-case`
+1. React Component: `camel-case`
+1. File Name: `kebab-case`
+
 
 ## New line practices
 1. A new line after every CSS block
@@ -23,6 +30,20 @@
 ## Javascript
 1. Use ES6 scripts
 1. Try avoiding console log
+1. No use of `eval`
+1. Appropriate variable name
+1. Declaration at top
+1. Avoid creating variables inside a loop
+1. For string concatenation and replacement, use string template literals
+1. Reduce globals
+1. Use arrow functions
+1. Avoid `var`, use `let` and `const`
+1. Use inline object instead of `new Object()`
+1. Use `[]` instead of `new Array()`
+1. Spread operator, use it as much as possible
+1. Try non-blocker code, use `async`
+1. Easy to access properties using destructuring 
+
 
 ## React Practices
 1. Try to use CSS per component-based
@@ -54,5 +75,5 @@
 
 
 ## Helpers
-1. Linter Config: <link to linter config>
-1. Prettier Config: <Link to prettier config>
+1. Linter Config: --link to linter config--
+1. Prettier Config: --Link to prettier config--
