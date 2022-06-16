@@ -8,5 +8,5 @@
 A GUI or a way within react-play website whereupon user clicking create button, taking him the sequence of steps and create a play and fork it to his account and create a branch with same as play name in his account.
 
 Here is an idea about boiler plate and work flow sequence 
-![boiler plate and steps of workflow of creating play](https://drive.google.com/file/d/1ai0RNMwTHc_r3HoOyJI2IloLIMynukR0/view?usp=sharing)
+![steps to create play](https://drive.google.com/file/d/1ai0RNMwTHc_r3HoOyJI2IloLIMynukR0/view?usp=sharing)
 
