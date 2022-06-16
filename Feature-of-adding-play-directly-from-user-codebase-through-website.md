@@ -7,6 +7,7 @@
 ### What feature to bring in?
 A GUI or a way within react-play website whereupon user clicking create button, taking him the sequence of steps and create a play and fork it to his account and create a branch with same as play name in his account.
 
-Here is an idea about boiler plate and work flow sequence 
+Here is an idea about boilerplate and workflow sequence 
+
 ![steps to create play](https://drive.google.com/file/d/1ai0RNMwTHc_r3HoOyJI2IloLIMynukR0/view?usp=sharing)
 
