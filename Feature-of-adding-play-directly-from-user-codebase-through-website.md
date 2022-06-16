@@ -9,5 +9,5 @@ A GUI or a way within react-play website whereupon user clicking create button, 
 
 Here is an idea about boilerplate and workflow sequence 
 
-![steps to create play](https://drive.google.com/file/d/1ai0RNMwTHc_r3HoOyJI2IloLIMynukR0/view?usp=sharing)
+[https://drive.google.com/file/d/1ai0RNMwTHc_r3HoOyJI2IloLIMynukR0/view?usp=sharing](https://drive.google.com/file/d/1ai0RNMwTHc_r3HoOyJI2IloLIMynukR0/view?usp=sharing)
 
