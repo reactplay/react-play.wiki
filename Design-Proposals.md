@@ -16,3 +16,6 @@ The main idea comes from the fact that the `react-play` is getting recognized an
 - [react-play-store](https://github.com/reactplay/react-play-store): Holds all individual play components. This creates isolation from container application
 - [create-react-play](https://github.com/reactplay/create-react-play): Backbone of the application to manage the entire infrastructure 
 - [docs](https://github.com/reactplay/docs): Holds all context sensitive/insensitive documentations
+
+## High-level idea
+![action_flow](https://user-images.githubusercontent.com/7145967/183263953-502b24d1-fafc-4249-a6d4-0bcfacf2cee9.jpg)
