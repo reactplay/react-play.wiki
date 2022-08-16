@@ -27,4 +27,4 @@ Here are basic test cases we need to take care of as part of the end-to-end test
 
 - The Play details page Header elements to render as expected.
 - The Play details should not be blank.
-- The 404 page should be rendered for a non-matching route.
+- The 404 page should be rendered for a non-existing route.
