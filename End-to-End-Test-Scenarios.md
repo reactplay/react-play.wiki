@@ -1,6 +1,8 @@
 ## Test Scenarios
 
-Here are basic test cases we need to take care of as part of the end-to-end test scenarios. Please note, that we need to run them as a test suite. As we change the application features, these test cases must be modified accordingly.
+Here are basic test cases we need to take care of as part of the end-to-end test scenarios. 
+
+> Please note, that we need to run them as a test suite. As we change the application features, these test cases must be modified accordingly.
 
 ### Home Page
 
