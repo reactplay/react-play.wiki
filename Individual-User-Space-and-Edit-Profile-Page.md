@@ -28,3 +28,10 @@
 1. Add or remove Social links upto specific number of links
 1. Add or remove Skills 
 1. Option to Manually Enter Blog Links 
+
+# Tasks
+[] Bring user icon and on click should authenticate and navigate to the user profile. @Nagarjun
+[] Build Individual user profile page - Layout @Nagarjun
+[] User profile - left side.
+[] User profile - right side.
+[] Connect users (wherever listed in the UI) to the user profile.
