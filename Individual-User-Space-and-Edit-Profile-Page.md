@@ -30,7 +30,7 @@
 1. Option to Manually Enter Blog Links 
 
 # Tasks
-1. Bring the user icon and on click should authenticate and navigate to the user profile. @Nagarjun
+1. Bring the user icon and on click should authenticate and navigate to the user profile. @Nagarjun - COMPLETED
 2. Build Individual user profile page - Layout @Nagarjun
 3. User profile - left side.
 4. User profile - right side.
