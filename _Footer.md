@@ -1,1 +1,1 @@
-ReactPlay - The MIT License (MIT) Copyright ©2022 is an open-source project made with ❤️ by Tapas Adhikary and friends.
+ReactPlay - The MIT License (MIT) Copyright ©2023 is an open-source project made with ❤️ by Tapas Adhikary and friends.
